@@ -1,0 +1,10 @@
+# IDEs e editores
+.vscode/
+
+# Compilação e binários
+build/
+*.o
+*.out
+
+# Executáveis (caso você compile na raiz)
+server
